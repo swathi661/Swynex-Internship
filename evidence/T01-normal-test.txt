@@ -1,0 +1,2 @@
+Asset Register created successfully!
+Total unique assets: 3

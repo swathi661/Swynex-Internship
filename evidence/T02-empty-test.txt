@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/Swynex-Internship/Task-01/scripts/asset_inventory.py", line 9, in <module>
+    raise ValueError("Input file is missing or empty!")
+ValueError: Input file is missing or empty!

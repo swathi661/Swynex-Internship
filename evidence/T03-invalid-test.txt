@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/Swynex-Internship/Task-01/scripts/asset_inventory.py", line 25, in <module>
+    raise ValueError(f"Invalid asset found: {asset}")
+ValueError: Invalid asset found: INVALID-ASSET

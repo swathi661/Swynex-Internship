@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records and 3 unique assets,24 records and 3 unique assets,PASS,Asset register output
+T02,Empty input,Reject empty input,ValueError: Input file is missing or empty!,PASS,Empty input test output
+T03,Constraint violation,Reject invalid asset,ValueError: Invalid asset found: INVALID-ASSET,PASS,Invalid test output
