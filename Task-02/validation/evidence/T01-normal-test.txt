@@ -1,0 +1,4 @@
+Log analysis completed successfully!
+Total assets analyzed: 3
+Total events analyzed: 24
+Inconsistency report created successfully!

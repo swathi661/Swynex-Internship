@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/Swynex-Internship/Task-02/scripts/log_analyzer.py", line 25, in <module>
+    raise ValueError(f'Invalid asset found: {row["asset"]}')
+ValueError: Invalid asset found: INVALID-ASSET

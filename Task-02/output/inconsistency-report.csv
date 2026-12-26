@@ -1,0 +1,3 @@
+event_id,asset,event_type,decision,analysis
+EVENT-0024,LAB-01,access_denied,allow,Needs investigation
+EVENT-0001,LAB-02,access_denied,allow,Needs investigation

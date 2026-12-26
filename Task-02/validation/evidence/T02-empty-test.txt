@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/Swynex-Internship/Task-02/scripts/log_analyzer.py", line 18, in <module>
+    raise ValueError("Input file is missing or empty!")
+ValueError: Input file is missing or empty!

@@ -1,0 +1,2 @@
+event_id,asset,service,severity,event_type,decision
+EVENT-TEST-01,INVALID-ASSET,Installation,low,login,allow

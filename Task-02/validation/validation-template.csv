@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 events and 3 assets,24 events and 3 assets,PASS,T01-normal-test.txt
+T02,Missing or empty input,Reject empty input,ValueError raised,PASS,T02-empty-test.txt
+T03,Constraint violation,Reject invalid asset,Invalid asset rejected,PASS,T03-invalid-test.txt
